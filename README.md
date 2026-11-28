@@ -6,8 +6,9 @@
 
 A verified record of the problems I investigated, the solutions I built, and the impact that landed in maintained open-source projects.
 
-[![Merged PRs](https://img.shields.io/badge/Merged_PRs-3-2ea44f?style=for-the-badge&logo=github)](#contribution-scoreboard)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-3-0969da?style=for-the-badge&logo=git)]
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-15-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3AMahnoor-Zaffar+is%3Amerged+-user%3AMahnoor-Zaffar)
+[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-8-0969da?style=for-the-badge&logo=git)]
+[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-3-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-144%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
 
@@ -29,6 +30,8 @@ A verified record of the problems I investigated, the solutions I built, and the
 ---
 
 ## Contribution scoreboard
+
+The three case studies below highlight the most substantial work from **15 merged external PRs across 8 upstream repositories**.
 
 | Project | Area | Contribution | Evidence |
 | --- | --- | --- | --- |
