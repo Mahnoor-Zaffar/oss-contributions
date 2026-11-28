@@ -1,10 +1,34 @@
+<div align="center">
+
 # Open Source Contributions
 
-A verified record of my merged contributions to upstream projects. Each entry links to the original pull request and explains the engineering problem, the solution that landed, and its impact.
+### Engineering contributions that shipped upstream
 
-> Last verified: 28 November 2026. This page counts merged upstream work only; open or unmerged proposals are not included.
+A verified record of the problems I investigated, the solutions I built, and the impact that landed in maintained open-source projects.
 
-## At a glance
+[![Merged PRs](https://img.shields.io/badge/Merged_PRs-3-2ea44f?style=for-the-badge&logo=github)](#contribution-scoreboard)
+[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-3-0969da?style=for-the-badge&logo=git)]
+[![Tests Added](https://img.shields.io/badge/Tests_Added-144%2B-8250df?style=for-the-badge&logo=pytest)]
+[![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
+
+[![GitHub](https://img.shields.io/badge/GitHub-Mahnoor--Zaffar-181717?style=flat-square&logo=github)](https://github.com/Mahnoor-Zaffar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mahnoorzaffar.dev-0ea5e9?style=flat-square&logo=vercel)](https://www.mahnoorzaffar.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahnoor_Zaffar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mahnoor-zaffar/)
+
+</div>
+
+> [!NOTE]
+> Every claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
+
+**Last verified:** 28 November 2026
+
+### Navigate
+
+[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [How I work](#how-i-approach-upstream-work)
+
+---
+
+## Contribution scoreboard
 
 | Project | Area | Contribution | Evidence |
 | --- | --- | --- | --- |
@@ -21,7 +45,12 @@ A verified record of my merged contributions to upstream projects. Each entry li
 
 ---
 
-## Temporal Rust SDK — correct labelled heartbeat metrics
+## 1. Temporal Rust SDK — correct labelled heartbeat metrics
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/temporalio/sdk-rust/pull/1593)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)
+![Observability](https://img.shields.io/badge/Focus-Observability-8b5cf6?style=flat-square)
+![Change](https://img.shields.io/badge/Change-5_files-64748b?style=flat-square)
 
 **Merged:** 9 October 2026  
 **Pull request:** [temporalio/sdk-rust#1593](https://github.com/temporalio/sdk-rust/pull/1593)  
@@ -54,7 +83,12 @@ Workers using buffered or custom metrics backends now report accurate task-slot 
 
 ---
 
-## VidXP — reproducible indexing-latency benchmark
+## 2. VidXP — reproducible indexing-latency benchmark
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/grayhatdevelopers/vidxp/pull/128)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Performance](https://img.shields.io/badge/Focus-Performance_Engineering-f59e0b?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-39-8250df?style=flat-square&logo=pytest)
 
 **Merged:** 14 September 2026  
 **Pull request:** [grayhatdevelopers/vidxp#128](https://github.com/grayhatdevelopers/vidxp/pull/128)  
@@ -88,7 +122,12 @@ Maintainers gained a reproducible measurement surface for evaluating performance
 
 ---
 
-## CodeBloom — backend hardening and first automated test suite
+## 3. CodeBloom — backend hardening and first automated test suite
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/Eraj67/CodeBloom/pull/4)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Security](https://img.shields.io/badge/Focus-Backend_Security-dc2626?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-105-8250df?style=flat-square&logo=vitest)
 
 **Merged:** 21 August 2026  
 **Pull request:** [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4)  
@@ -141,8 +180,16 @@ The contribution fixed concrete production-facing failures, strengthened session
 5. Respond to review by improving the design, not merely making the diff pass.
 6. Count a contribution here only after it is merged upstream.
 
-## Contact
+---
 
-- [GitHub](https://github.com/Mahnoor-Zaffar)
-- [Portfolio](https://www.mahnoorzaffar.dev/)
-- [LinkedIn](https://www.linkedin.com/in/mahnoor-zaffar/)
+<div align="center">
+
+### Let's connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Mahnoor-Zaffar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel)](https://www.mahnoorzaffar.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mahnoor-zaffar/)
+
+<sub>Built from upstream evidence, not self-reported contribution counts.</sub>
+
+</div>
