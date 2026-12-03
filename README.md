@@ -6,10 +6,10 @@
 
 A verified record of the problems I investigated, the solutions I built, and the impact that landed in maintained open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-15-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3AMahnoor-Zaffar+is%3Amerged+-user%3AMahnoor-Zaffar)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-8-0969da?style=for-the-badge&logo=git)]
-[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-3-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
-[![Tests Added](https://img.shields.io/badge/Tests_Added-144%2B-8250df?style=for-the-badge&logo=pytest)]
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-18-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3AMahnoor-Zaffar+is%3Amerged+-user%3AMahnoor-Zaffar)
+[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-10-0969da?style=for-the-badge&logo=git)]
+[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-5-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
+[![Tests Added](https://img.shields.io/badge/Tests_Added-160%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mahnoor--Zaffar-181717?style=flat-square&logo=github)](https://github.com/Mahnoor-Zaffar)
@@ -21,23 +21,25 @@ A verified record of the problems I investigated, the solutions I built, and the
 > [!NOTE]
 > Every claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
 
-**Last verified:** 28 November 2026
+**Last verified:** 3 December 2026
 
 ### Navigate
 
-[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [How I work](#how-i-approach-upstream-work)
+[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp](#4-owasp-legacy2mcp--safe-enterprise-integration) · [cve-lite-cli](#5-owasp-cve-lite-cli--correct-npm-workspace-license-classification) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
 ## Contribution scoreboard
 
-The three case studies below highlight the most substantial work from **15 merged external PRs across 8 upstream repositories**.
+The five case studies below highlight the most substantial work from **18 merged external PRs across 10 upstream repositories**.
 
 | Project | Area | Contribution | Evidence |
 | --- | --- | --- | --- |
 | Temporal Rust SDK | Distributed systems · observability | Correct worker-heartbeat metrics for buffered and custom metrics backends | [temporalio/sdk-rust#1593](https://github.com/temporalio/sdk-rust/pull/1593) |
 | VidXP | Video intelligence · performance engineering | Reproducible indexing-latency benchmark with real and synthetic media | [grayhatdevelopers/vidxp#128](https://github.com/grayhatdevelopers/vidxp/pull/128) |
 | CodeBloom | Backend engineering · security · testing | API hardening and the backend's first automated test suite | [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4) |
+| OWASP legacy2mcp | Enterprise integration · MCP security | Safe read-only SAP adapter and live-verified FHIR connection guide | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) |
+| OWASP cve-lite-cli | Supply-chain security · npm workspaces | Correct direct/transitive license classification by lockfile path | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) |
 
 ## Impact highlights
 
@@ -45,6 +47,9 @@ The three case studies below highlight the most substantial work from **15 merge
 - Added a performance-regression measurement surface to a multimodal video-indexing system.
 - Added 105 backend tests while fixing authentication, upload, routing, and error-handling defects.
 - Worked through upstream review: the Temporal contribution was redesigned after requested changes, then approved and merged.
+- Added a typed, allowlist-only SAP RFC/BAPI adapter that prevents arbitrary model-controlled calls and keeps write transactions disabled.
+- Published a live-verified FHIR integration guide covering discovery limits, narrow read-only allowlists, PHI handling, and audit-log risks.
+- Corrected npm workspace license classification so declared dependencies remain direct while nested copies remain transitive.
 
 ---
 
@@ -171,6 +176,81 @@ Hardened the API across validation, authentication, uploads, routing, and failur
 The contribution fixed concrete production-facing failures, strengthened session and endpoint security, and gave the backend a regression safety net for future work. Authentication, profiles, uploads, course routing, progress, and contact handling became test-backed instead of relying on manual verification.
 
 **Merged change:** 36 files changed; 105 tests added.
+
+---
+
+## 4. OWASP legacy2mcp — safe enterprise integration
+
+[![SAP PR](https://img.shields.io/badge/SAP_Adapter-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/legacy2mcp/pull/177)
+[![FHIR PR](https://img.shields.io/badge/FHIR_Guide-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/legacy2mcp/pull/173)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Security](https://img.shields.io/badge/Focus-Safe_MCP_Tools-dc2626?style=flat-square)
+![Tests](https://img.shields.io/badge/Adapter_Tests-16-8250df?style=flat-square&logo=pytest)
+
+**Merged:** 2–3 December 2026  
+**Pull requests:** [OWASP/legacy2mcp#177](https://github.com/OWASP/legacy2mcp/pull/177) · [OWASP/legacy2mcp#173](https://github.com/OWASP/legacy2mcp/pull/173)  
+**Scope:** Python · Model Context Protocol · SAP RFC/BAPI · FHIR · safety boundaries
+
+### Problem
+
+Enterprise systems need narrow, auditable integrations rather than generic tools that let a model choose any remote operation. SAP RFC/BAPI access was not available, and a generic RFC tool would have exposed dangerous write and transaction functions. FHIR users faced a different integration gap: HAPI published useful metadata outside the OpenAPI paths that automatic discovery probed, so the default flow produced an empty scaffold without explaining the safe manual path.
+
+### Solution
+
+For SAP, I added the first read-only RFC/BAPI adapter slice:
+
+- Exposed one typed MCP tool per explicitly allowlisted read function.
+- Generated closed JSON schemas from PyRFC metadata, including nested structures and tables.
+- Preserved SAP decimal, NUMC, date, time, and binary values without lossy conversion.
+- Rejected `RFC_READ_TABLE`, transaction helpers, name collisions, and undeclared write intent.
+- Kept configured write functions hidden even when write operations are enabled.
+- Opened and closed a separate connection per tool call, applied timeouts, and converted BAPI error returns into clean adapter errors.
+
+For FHIR, I added a live-verified connection guide:
+
+- Documented the exact REST initialization flow and why HAPI's OpenAPI document is not discovered automatically.
+- Showed contract-based discovery through `/api-docs`, including the need to reduce 4,611 discovered operations before exposure.
+- Supplied a tested read-only allowlist for CapabilityStatement access and a narrow synthetic patient-count search.
+- Covered bearer tokens, PHI exposure, audit-log arguments and error URLs, pagination, media types, and search semantics.
+
+### Impact
+
+Maintainers gained a safety-first SAP adapter with explicit, reviewable tool boundaries and an honest FHIR onboarding path grounded in live verification. The SAP adapter added 16 focused tests and passed the 601-test project suite. Live SAP validation and write transactions remain deliberately deferred; that limitation is documented rather than hidden.
+
+**Merged change:** 13 files across two PRs, 1,388 additions and 10 deletions.
+
+---
+
+## 5. OWASP cve-lite-cli — correct npm workspace license classification
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/cve-lite-cli/pull/1926)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supply Chain](https://img.shields.io/badge/Focus-Supply_Chain_Security-f59e0b?style=flat-square)
+![Validation](https://img.shields.io/badge/Tests-5%2C636_Passing-8250df?style=flat-square)
+
+**Merged:** 2 December 2026  
+**Pull request:** [OWASP/cve-lite-cli#1926](https://github.com/OWASP/cve-lite-cli/pull/1926)  
+**Scope:** TypeScript · npm lockfiles · workspaces · software composition analysis
+
+### Problem
+
+The license classifier identified direct dependencies using names from only the root lockfile entry. That missed dependencies declared by npm workspace members and could also classify unrelated nested copies incorrectly. In a monorepo, the same package name can appear at several lockfile paths, so name-only matching is not enough to distinguish a workspace's direct dependency from a transitive copy.
+
+### Solution
+
+The merged fix makes classification path-aware:
+
+- Resolves each root or workspace declaration to its exact npm lockfile path.
+- Selects the nearest installed copy for each declaration.
+- Matches npm workspace patterns with compatible glob and negation behavior.
+- Excludes ordinary local file dependencies from workspace classification.
+- Adds regression coverage for workspace declarations, nested copies, ancestor resolution, and workspace pattern edge cases.
+
+### Impact
+
+License findings now report dependencies declared by workspace members as direct while preserving transitive classification for nested copies used through other packages. This improves the accuracy of remediation guidance in monorepos without changing migrations, flags, or unrelated scan behavior. Validation passed all 288 suites and 5,636 tests.
+
+**Merged change:** 5 files, 253 additions and 10 deletions.
 
 ---
 
