@@ -6,10 +6,10 @@
 
 A verified record of the problems I investigated, the solutions I built, and the impact that landed in maintained open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-18-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3AMahnoor-Zaffar+is%3Amerged+-user%3AMahnoor-Zaffar)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-10-0969da?style=for-the-badge&logo=git)]
-[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-5-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
-[![Tests Added](https://img.shields.io/badge/Tests_Added-160%2B-8250df?style=for-the-badge&logo=pytest)]
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-22-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3AMahnoor-Zaffar+is%3Amerged+-user%3AMahnoor-Zaffar)
+[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-12-0969da?style=for-the-badge&logo=git)]
+[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
+[![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mahnoor--Zaffar-181717?style=flat-square&logo=github)](https://github.com/Mahnoor-Zaffar)
@@ -21,17 +21,17 @@ A verified record of the problems I investigated, the solutions I built, and the
 > [!NOTE]
 > Every claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
 
-**Last verified:** 3 December 2026
+**Last verified:** 11 December 2026
 
 ### Navigate
 
-[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp](#4-owasp-legacy2mcp--safe-enterprise-integration) · [cve-lite-cli](#5-owasp-cve-lite-cli--correct-npm-workspace-license-classification) · [How I work](#how-i-approach-upstream-work)
+[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
 ## Contribution scoreboard
 
-The five case studies below highlight the most substantial work from **18 merged external PRs across 10 upstream repositories**.
+The six case studies below highlight the most substantial work from **22 merged external PRs across 12 upstream repositories**.
 
 | Project | Area | Contribution | Evidence |
 | --- | --- | --- | --- |
@@ -39,7 +39,8 @@ The five case studies below highlight the most substantial work from **18 merged
 | VidXP | Video intelligence · performance engineering | Reproducible indexing-latency benchmark with real and synthetic media | [grayhatdevelopers/vidxp#128](https://github.com/grayhatdevelopers/vidxp/pull/128) |
 | CodeBloom | Backend engineering · security · testing | API hardening and the backend's first automated test suite | [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4) |
 | OWASP legacy2mcp | Enterprise integration · MCP security | Safe read-only SAP adapter and live-verified FHIR connection guide | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) |
-| OWASP cve-lite-cli | Supply-chain security · npm workspaces | Correct direct/transitive license classification by lockfile path | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) |
+| OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and fail closed on invalid or missing response signatures | [#201](https://github.com/OWASP/legacy2mcp/pull/201) |
+| OWASP cve-lite-cli | Supply-chain security · npm dependency identity | Correct workspace directness and resolve npm aliases by canonical registry name | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [#1983](https://github.com/OWASP/cve-lite-cli/pull/1983) |
 
 ## Impact highlights
 
@@ -49,7 +50,9 @@ The five case studies below highlight the most substantial work from **18 merged
 - Worked through upstream review: the Temporal contribution was redesigned after requested changes, then approved and merged.
 - Added a typed, allowlist-only SAP RFC/BAPI adapter that prevents arbitrary model-controlled calls and keeps write transactions disabled.
 - Published a live-verified FHIR integration guide covering discovery limits, narrow read-only allowlists, PHI handling, and audit-log risks.
+- Added SOAP XML Signature with RSA-SHA256/SHA-256, separate client and service certificates, downgrade protection, and fail-closed response verification.
 - Corrected npm workspace license classification so declared dependencies remain direct while nested copies remain transitive.
+- Fixed license lookups for npm aliases while preserving the installed alias in user-facing findings.
 
 ---
 
@@ -221,20 +224,59 @@ Maintainers gained a safety-first SAP adapter with explicit, reviewable tool bou
 
 ---
 
-## 5. OWASP cve-lite-cli — correct npm workspace license classification
+## 5. OWASP legacy2mcp — SOAP WS-Security XML Signature
 
-[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/cve-lite-cli/pull/1926)
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/legacy2mcp/pull/201)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Security](https://img.shields.io/badge/Focus-XML_Signature-dc2626?style=flat-square)
+![Tests](https://img.shields.io/badge/Focused_Tests-32-8250df?style=flat-square&logo=pytest)
+
+**Merged:** 4 December 2026  
+**Pull request:** [OWASP/legacy2mcp#201](https://github.com/OWASP/legacy2mcp/pull/201)  
+**Scope:** Python · SOAP · WS-Security · XML Signature · transport hardening
+
+### Problem
+
+The SOAP adapter supported mutual TLS and UsernameToken authentication, but it could not sign request content or authenticate signed responses. PasswordText credentials also needed an explicit transport boundary so they could never cross plain HTTP or an HTTPS-to-HTTP redirect.
+
+### Solution
+
+Added an optional, closed XML Signature configuration:
+
+- Signs the SOAP Body and a fresh Timestamp with RSA-SHA256 and SHA-256.
+- Verifies responses with a separately configured service certificate rather than the client certificate.
+- Rejects unsigned, modified, weakly signed, ambiguously signed, and empty responses when verification is enabled.
+- Ensures the signature covers the exact SOAP Body Zeep deserializes.
+- Resolves keys, certificates, and passwords only through named environment variables.
+- Refuses PasswordText over plain HTTP and redirect downgrades.
+- Hides non-SOAP WSDL bindings when WS-Security is active and invokes the exact discovered service and port.
+- Adds an optional `legacy2mcp[wsse]` dependency, offline fixtures, documentation, examples, and a dedicated CI job.
+
+### Impact
+
+The adapter can now authenticate selected SOAP content in both directions and fails closed when response verification is enabled. The contribution added 32 focused security tests; the full project validation reported 751 passing tests and 4 skips. The documented boundary remains explicit: XML Signature does not encrypt messages, the service certificate is pinned rather than chain-validated, and the work has not yet been tested against a live external SOAP service.
+
+**Merged change:** 14 files, 1,139 additions and 43 deletions.
+
+---
+
+## 6. OWASP cve-lite-cli — correct npm dependency identity and workspace classification
+
+[![Workspace PR](https://img.shields.io/badge/Workspaces-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/cve-lite-cli/pull/1926)
+[![Alias PR](https://img.shields.io/badge/npm_Aliases-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/cve-lite-cli/pull/1983)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Supply Chain](https://img.shields.io/badge/Focus-Supply_Chain_Security-f59e0b?style=flat-square)
 ![Validation](https://img.shields.io/badge/Tests-5%2C636_Passing-8250df?style=flat-square)
 
-**Merged:** 2 December 2026  
-**Pull request:** [OWASP/cve-lite-cli#1926](https://github.com/OWASP/cve-lite-cli/pull/1926)  
-**Scope:** TypeScript · npm lockfiles · workspaces · software composition analysis
+**Merged:** 2–6 December 2026  
+**Pull requests:** [OWASP/cve-lite-cli#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [OWASP/cve-lite-cli#1983](https://github.com/OWASP/cve-lite-cli/pull/1983)  
+**Scope:** TypeScript · npm lockfiles · aliases · workspaces · software composition analysis
 
 ### Problem
 
 The license classifier identified direct dependencies using names from only the root lockfile entry. That missed dependencies declared by npm workspace members and could also classify unrelated nested copies incorrectly. In a monorepo, the same package name can appear at several lockfile paths, so name-only matching is not enough to distinguish a workspace's direct dependency from a transitive copy.
+
+A separate identity problem affected non-npm lockfiles: when an installed alias such as `my-alias` pointed to a canonical package such as `real-gpl-pkg`, registry metadata was fetched under the alias instead of the real registry name. That could hide the package's actual license while the finding still needed to remain understandable in terms of the installed alias.
 
 ### Solution
 
@@ -245,12 +287,23 @@ The merged fix makes classification path-aware:
 - Matches npm workspace patterns with compatible glob and negation behavior.
 - Excludes ordinary local file dependencies from workspace classification.
 - Adds regression coverage for workspace declarations, nested copies, ancestor resolution, and workspace pattern edge cases.
+- Resolves npm aliases to the canonical registry package for metadata lookup.
+- Preserves the installed alias in emitted findings so users can map results back to their manifest.
 
 ### Impact
 
-License findings now report dependencies declared by workspace members as direct while preserving transitive classification for nested copies used through other packages. This improves the accuracy of remediation guidance in monorepos without changing migrations, flags, or unrelated scan behavior. Validation passed all 288 suites and 5,636 tests.
+License findings now report dependencies declared by workspace members as direct while preserving transitive classification for nested copies used through other packages. Alias lookups use the canonical package's license metadata without losing the name users recognize from their manifest. The workspace validation passed 288 suites and 5,636 tests; the alias follow-up passed 297 suites and 5,836 tests.
 
-**Merged change:** 5 files, 253 additions and 10 deletions.
+**Merged change:** Across two PRs, 7 file changes, 286 additions and 11 deletions.
+
+---
+
+## Other recent merged contributions
+
+| Project | Merged contribution | Evidence |
+| --- | --- | --- |
+| ML4SCI DeepLense AI Scientist | Corrected the Experiment Planner status to show that it is on `main`, with direct links to the implementation and tests. | [ML4SCI/DeepLense-AI-Scientist#102](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/102) |
+| OpenMS benchmarking | Replaced a hardcoded landing-page submission count with the total from the same pinned snapshot used by the generated detail page, plus a regression test and CI coverage. | [OpenMS/OpenMS-benchmarking#44](https://github.com/OpenMS/OpenMS-benchmarking/pull/44) |
 
 ---
 
