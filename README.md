@@ -25,7 +25,7 @@ A verified record of the problems I investigated, the solutions I built, and the
 
 ### Navigate
 
-[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [How I work](#how-i-approach-upstream-work)
+[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [Upstream project impact](#upstream-project-impact) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
@@ -309,6 +309,26 @@ License findings now report dependencies declared by workspace members as direct
 | OWASP legacy2mcp | Added SOAP mutual TLS and WS-Security UsernameToken support. | [OWASP/legacy2mcp#189](https://github.com/OWASP/legacy2mcp/pull/189) |
 | OWASP cve-lite-cli | Added an opt-in CI gate for unknown-severity findings. | [OWASP/cve-lite-cli#2074](https://github.com/OWASP/cve-lite-cli/pull/2074) |
 | OpenMS benchmarking | Made fixture provenance checks return a failure if any fixture comparison reports a mismatch. | [OpenMS/OpenMS-benchmarking#53](https://github.com/OpenMS/OpenMS-benchmarking/pull/53) |
+
+---
+
+## Upstream project impact
+
+Seven repositories where I have merged contributions accepted pull requests from at least 20 distinct external contributors between 14 December 2025 and 14 December 2026.
+
+| Upstream repository | External contributors with merged PRs | My merged PR |
+| --- | ---: | --- |
+| [zero-to-mastery/start-here-guidelines](https://github.com/zero-to-mastery/start-here-guidelines) | [291](https://github.com/zero-to-mastery/start-here-guidelines/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#23906](https://github.com/zero-to-mastery/start-here-guidelines/pull/23906) |
+| [shamilahmdt/devtasks](https://github.com/shamilahmdt/devtasks) | [121](https://github.com/shamilahmdt/devtasks/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#380](https://github.com/shamilahmdt/devtasks/pull/380) |
+| [OWASP/cve-lite-cli](https://github.com/OWASP/cve-lite-cli) | [110](https://github.com/OWASP/cve-lite-cli/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#2074](https://github.com/OWASP/cve-lite-cli/pull/2074) |
+| [younisdev/dyvix-ui](https://github.com/younisdev/dyvix-ui) | [65](https://github.com/younisdev/dyvix-ui/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#330](https://github.com/younisdev/dyvix-ui/pull/330) |
+| [temporalio/sdk-rust](https://github.com/temporalio/sdk-rust) | [62](https://github.com/temporalio/sdk-rust/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#1593](https://github.com/temporalio/sdk-rust/pull/1593) |
+| [ML4SCI/DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) | [56](https://github.com/ML4SCI/DeepLense-AI-Scientist/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#102](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/102) |
+| [SandeepVashishtha/Eventra](https://github.com/SandeepVashishtha/Eventra) | [At least 21](https://github.com/SandeepVashishtha/Eventra/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#10309](https://github.com/SandeepVashishtha/Eventra/pull/10309) |
+
+Contributor counts use GitHub’s PR author association. Each human account is counted once per repository, with owners, members, and collaborators excluded. Eventra’s figure is a lower bound from the PRs reviewed.
+
+**OpenSSF Criticality Score.** The July 2025 OpenSSF dataset records a score of **0.59097** for `zero-to-mastery/start-here-guidelines`, above 0.4. I contributed to this upstream repository. [OpenSSF data snapshot](https://github.com/ossf/criticality_score/blob/main/data/20250725_all.csv.gz) · [My merged PR](https://github.com/zero-to-mastery/start-here-guidelines/pull/23906)
 
 ---
 
