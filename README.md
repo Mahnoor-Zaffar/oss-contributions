@@ -1,14 +1,12 @@
 <div align="center">
 
-# Open Source Contributions
+# My merged upstream PR work
 
-### Engineering contributions that shipped upstream
-
-A verified record of the problems I investigated, the solutions I built, and the impact that landed in maintained open-source projects.
+A record of the problems I investigated, the changes I shipped, and the outcomes of my merged pull requests in open-source projects.
 
 [![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-26-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14)
 [![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-12-0969da?style=for-the-badge&logo=git)]
-[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
+[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
 
@@ -19,21 +17,21 @@ A verified record of the problems I investigated, the solutions I built, and the
 </div>
 
 > [!NOTE]
-> Every claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
+> My contribution totals and case studies cover merged PRs I authored. Each case study links to the PRs behind the changes. The repository statistics describe the projects where I contributed and link to their own sources.
 
 **Last verified:** 14 December 2026
 
 ### Navigate
 
-[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [Upstream project impact](#upstream-project-impact) · [How I work](#how-i-approach-upstream-work)
+[My PR contributions](#my-pr-contributions) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [Upstream repository statistics](#upstream-repository-statistics) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
-## Contribution scoreboard
+## My PR contributions
 
 From 14 December 2025 through 14 December 2026, I authored **26 pull requests that merged across 12 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14). The six case studies below highlight selected contributions.
 
-| Project | Area | Contribution | Evidence |
+| Project | Area | What my PRs changed | Merged PR evidence |
 | --- | --- | --- | --- |
 | Temporal Rust SDK | Distributed systems · observability | Correct worker-heartbeat metrics for buffered and custom metrics backends | [temporalio/sdk-rust#1593](https://github.com/temporalio/sdk-rust/pull/1593) |
 | VidXP | Video intelligence · performance engineering | Reproducible indexing-latency benchmark with real and synthetic media | [grayhatdevelopers/vidxp#128](https://github.com/grayhatdevelopers/vidxp/pull/128) |
@@ -42,7 +40,7 @@ From 14 December 2025 through 14 December 2026, I authored **26 pull requests th
 | OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and verify signed responses, including timestamp freshness checks | [#201](https://github.com/OWASP/legacy2mcp/pull/201) · [#207](https://github.com/OWASP/legacy2mcp/pull/207) |
 | OWASP cve-lite-cli | Supply-chain security · npm dependency identity | Correct workspace directness and resolve npm aliases by canonical registry name | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [#1983](https://github.com/OWASP/cve-lite-cli/pull/1983) |
 
-## Impact highlights
+## Impact of my merged PRs
 
 - Fixed misleading zero-valued task-slot and poller counts in Temporal worker heartbeats.
 - Added a performance-regression measurement surface to a multimodal video-indexing system.
@@ -312,11 +310,11 @@ License findings now report dependencies declared by workspace members as direct
 
 ---
 
-## Upstream project impact
+## Upstream repository statistics
 
-Seven repositories where I have merged contributions accepted pull requests from at least 20 distinct external contributors between 14 December 2025 and 14 December 2026.
+Between 14 December 2025 and 14 December 2026, seven repositories I contributed to each accepted PRs from at least 20 distinct external contributors. The counts cover all qualifying authors in each repository. The final column links to an example of my merged PR work in that project.
 
-| Upstream repository | External contributors with merged PRs | My merged PR |
+| Upstream repository | Repository-wide count of external contributors with merged PRs | Example of my merged PR work |
 | --- | ---: | --- |
 | [zero-to-mastery/start-here-guidelines](https://github.com/zero-to-mastery/start-here-guidelines) | [291](https://github.com/zero-to-mastery/start-here-guidelines/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#23906](https://github.com/zero-to-mastery/start-here-guidelines/pull/23906) |
 | [shamilahmdt/devtasks](https://github.com/shamilahmdt/devtasks) | [121](https://github.com/shamilahmdt/devtasks/pulls?q=is%3Apr%20is%3Amerged%20merged%3A2025-12-14..2026-12-14) | [#380](https://github.com/shamilahmdt/devtasks/pull/380) |
@@ -328,7 +326,7 @@ Seven repositories where I have merged contributions accepted pull requests from
 
 Contributor counts use GitHub’s PR author association. Each human account is counted once per repository, with owners, members, and collaborators excluded. Eventra’s figure is a lower bound from the PRs reviewed.
 
-**OpenSSF Criticality Score.** The July 2025 OpenSSF dataset records a score of **0.59097** for `zero-to-mastery/start-here-guidelines`, above 0.4. I contributed to this upstream repository. [OpenSSF data snapshot](https://github.com/ossf/criticality_score/blob/main/data/20250725_all.csv.gz) · [My merged PR](https://github.com/zero-to-mastery/start-here-guidelines/pull/23906)
+**Repository-level OpenSSF Criticality Score.** OpenSSF’s July 2025 dataset gives `zero-to-mastery/start-here-guidelines` a score of **0.59097**. [OpenSSF data snapshot](https://github.com/ossf/criticality_score/blob/main/data/20250725_all.csv.gz)
 
 ---
 
