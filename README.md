@@ -19,13 +19,13 @@ A verified record of the problems I investigated, the solutions I built, and the
 </div>
 
 > [!NOTE]
-> Every claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
+> Every contribution claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
 
 **Last verified:** 11 December 2026
 
 ### Navigate
 
-[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [How I work](#how-i-approach-upstream-work)
+[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [How I work](#how-i-approach-upstream-work) · [Who should apply](#who-should-apply)
 
 ---
 
@@ -315,6 +315,16 @@ License findings now report dependencies declared by workspace members as direct
 4. Document validation commands, limitations, and migration effects.
 5. Respond to review by improving the design, not merely making the diff pass.
 6. Count a contribution here only after it is merged upstream.
+
+---
+
+## Who should apply
+
+- **Maintainers and library authors:** You maintain packages that others build on: 500 or more dependent repos, 100 or more dependent packages, or 200,000 or more combined monthly downloads across any registry (npm, PyPI, crates.io, RubyGems, or similar)
+- **Core contributors:** You're a listed committer or maintainer on a recognized foundation or language project: CPython, Rust team, Node.js TSC, Apache PMC, CNCF, Kubernetes, Linux kernel, Django, Rails, or similar
+- **Active contributors:** You've authored 100 or more pull requests merged into repos you don't own in the last 12 months
+- **Community builders:** One of your repos has had 20 or more unique external contributors with merged pull requests in the last 12 months
+- **Critical infrastructure:** Any repo you maintain has an OpenSSF criticality score of 0.4 or above
 
 ---
 
