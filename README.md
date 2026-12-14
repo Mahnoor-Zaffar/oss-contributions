@@ -6,7 +6,7 @@
 
 A verified record of the problems I investigated, the solutions I built, and the impact that landed in maintained open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-22-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3AMahnoor-Zaffar+is%3Amerged+-user%3AMahnoor-Zaffar)
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-26-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14)
 [![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-12-0969da?style=for-the-badge&logo=git)]
 [![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#contribution-scoreboard)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
@@ -19,19 +19,19 @@ A verified record of the problems I investigated, the solutions I built, and the
 </div>
 
 > [!NOTE]
-> Every contribution claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
+> Every claim below links to the upstream pull request that proves it. This record counts merged upstream work only; open and unmerged proposals are deliberately excluded.
 
-**Last verified:** 11 December 2026
+**Last verified:** 14 December 2026
 
 ### Navigate
 
-[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [How I work](#how-i-approach-upstream-work) · [Who should apply](#who-should-apply)
+[Contribution scoreboard](#contribution-scoreboard) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
 ## Contribution scoreboard
 
-The six case studies below highlight the most substantial work from **22 merged external PRs across 12 upstream repositories**.
+From 14 December 2025 through 14 December 2026, I authored **26 pull requests that merged across 12 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14). The six case studies below highlight selected contributions.
 
 | Project | Area | Contribution | Evidence |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ The six case studies below highlight the most substantial work from **22 merged 
 | VidXP | Video intelligence · performance engineering | Reproducible indexing-latency benchmark with real and synthetic media | [grayhatdevelopers/vidxp#128](https://github.com/grayhatdevelopers/vidxp/pull/128) |
 | CodeBloom | Backend engineering · security · testing | API hardening and the backend's first automated test suite | [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4) |
 | OWASP legacy2mcp | Enterprise integration · MCP security | Safe read-only SAP adapter and live-verified FHIR connection guide | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) |
-| OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and fail closed on invalid or missing response signatures | [#201](https://github.com/OWASP/legacy2mcp/pull/201) |
+| OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and verify signed responses, including timestamp freshness checks | [#201](https://github.com/OWASP/legacy2mcp/pull/201) · [#207](https://github.com/OWASP/legacy2mcp/pull/207) |
 | OWASP cve-lite-cli | Supply-chain security · npm dependency identity | Correct workspace directness and resolve npm aliases by canonical registry name | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [#1983](https://github.com/OWASP/cve-lite-cli/pull/1983) |
 
 ## Impact highlights
@@ -231,8 +231,8 @@ Maintainers gained a safety-first SAP adapter with explicit, reviewable tool bou
 ![Security](https://img.shields.io/badge/Focus-XML_Signature-dc2626?style=flat-square)
 ![Tests](https://img.shields.io/badge/Focused_Tests-32-8250df?style=flat-square&logo=pytest)
 
-**Merged:** 4 December 2026  
-**Pull request:** [OWASP/legacy2mcp#201](https://github.com/OWASP/legacy2mcp/pull/201)  
+**Merged:** 4 and 14 December 2026  
+**Pull requests:** [OWASP/legacy2mcp#201](https://github.com/OWASP/legacy2mcp/pull/201) · [OWASP/legacy2mcp#207](https://github.com/OWASP/legacy2mcp/pull/207)  
 **Scope:** Python · SOAP · WS-Security · XML Signature · transport hardening
 
 ### Problem
@@ -256,7 +256,9 @@ Added an optional, closed XML Signature configuration:
 
 The adapter can now authenticate selected SOAP content in both directions and fails closed when response verification is enabled. The contribution added 32 focused security tests; the full project validation reported 751 passing tests and 4 skips. The documented boundary remains explicit: XML Signature does not encrypt messages, the service certificate is pinned rather than chain-validated, and the work has not yet been tested against a live external SOAP service.
 
-**Merged change:** 14 files, 1,139 additions and 43 deletions.
+The follow-up verifies signed response timestamp freshness when a timestamp is present and lets deployments require one. It also validates signing credentials at startup and reports unsigned SOAP faults more clearly.
+
+**Initial merged change:** 14 files, 1,139 additions and 43 deletions.
 
 ---
 
@@ -304,6 +306,9 @@ License findings now report dependencies declared by workspace members as direct
 | --- | --- | --- |
 | ML4SCI DeepLense AI Scientist | Corrected the Experiment Planner status to show that it is on `main`, with direct links to the implementation and tests. | [ML4SCI/DeepLense-AI-Scientist#102](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/102) |
 | OpenMS benchmarking | Replaced a hardcoded landing-page submission count with the total from the same pinned snapshot used by the generated detail page, plus a regression test and CI coverage. | [OpenMS/OpenMS-benchmarking#44](https://github.com/OpenMS/OpenMS-benchmarking/pull/44) |
+| OWASP legacy2mcp | Added SOAP mutual TLS and WS-Security UsernameToken support. | [OWASP/legacy2mcp#189](https://github.com/OWASP/legacy2mcp/pull/189) |
+| OWASP cve-lite-cli | Added an opt-in CI gate for unknown-severity findings. | [OWASP/cve-lite-cli#2074](https://github.com/OWASP/cve-lite-cli/pull/2074) |
+| OpenMS benchmarking | Made fixture provenance checks return a failure if any fixture comparison reports a mismatch. | [OpenMS/OpenMS-benchmarking#53](https://github.com/OpenMS/OpenMS-benchmarking/pull/53) |
 
 ---
 
@@ -315,16 +320,6 @@ License findings now report dependencies declared by workspace members as direct
 4. Document validation commands, limitations, and migration effects.
 5. Respond to review by improving the design, not merely making the diff pass.
 6. Count a contribution here only after it is merged upstream.
-
----
-
-## Who should apply
-
-- **Maintainers and library authors:** You maintain packages that others build on: 500 or more dependent repos, 100 or more dependent packages, or 200,000 or more combined monthly downloads across any registry (npm, PyPI, crates.io, RubyGems, or similar)
-- **Core contributors:** You're a listed committer or maintainer on a recognized foundation or language project: CPython, Rust team, Node.js TSC, Apache PMC, CNCF, Kubernetes, Linux kernel, Django, Rails, or similar
-- **Active contributors:** You've authored 100 or more pull requests merged into repos you don't own in the last 12 months
-- **Community builders:** One of your repos has had 20 or more unique external contributors with merged pull requests in the last 12 months
-- **Critical infrastructure:** Any repo you maintain has an OpenSSF criticality score of 0.4 or above
 
 ---
 
