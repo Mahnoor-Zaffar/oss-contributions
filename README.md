@@ -4,8 +4,7 @@
 
 A record of the problems I investigated, the changes I shipped, and the outcomes of my merged pull requests in open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-26-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-12-0969da?style=for-the-badge&logo=git)]
+[![Open Source Contributions: 26 merged PRs across 12 upstream repos](https://img.shields.io/badge/Open_Source_Contributions-26_merged_PRs_across_12_upstream_repos-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14)
 [![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
