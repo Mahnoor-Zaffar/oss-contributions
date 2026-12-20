@@ -4,8 +4,8 @@
 
 A record of the problems I investigated, the changes I shipped, and the outcomes of my merged pull requests in open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-26-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-12-0969da?style=for-the-badge&logo=git)]
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-31-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-21..2026-12-21)
+[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-13-0969da?style=for-the-badge&logo=git)]
 [![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
@@ -19,7 +19,7 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 > [!NOTE]
 > My contribution totals and case studies cover merged PRs I authored. Each case study links to the PRs behind the changes. The repository statistics describe the projects where I contributed and link to their own sources.
 
-**Last verified:** 14 December 2026
+**PR record last verified:** 21 December 2026
 
 ### Navigate
 
@@ -29,7 +29,7 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 
 ## My PR contributions
 
-From 14 December 2025 through 14 December 2026, I authored **26 pull requests that merged across 12 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-14..2026-12-14). The six case studies below highlight selected contributions.
+From 21 December 2025 through 21 December 2026, I authored **31 pull requests that merged across 13 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-21..2026-12-21). The six case studies below highlight selected contributions.
 
 | Project | Area | What my PRs changed | Merged PR evidence |
 | --- | --- | --- | --- |
@@ -302,6 +302,11 @@ License findings now report dependencies declared by workspace members as direct
 
 | Project | Merged contribution | Evidence |
 | --- | --- | --- |
+| OpenMS benchmarking | Extended the CI coverage guard to track shell contract tests and reject exclusions for tests already run in CI. | [OpenMS/OpenMS-benchmarking#36](https://github.com/OpenMS/OpenMS-benchmarking/pull/36) |
+| ML4SCI DeepLense AI Scientist | Fixed the super-resolution report layout so run lineage, judge comparisons, and total training time display in their intended sections. | [ML4SCI/DeepLense-AI-Scientist#428](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/428) |
+| OWASP cve-lite-cli | Added integration tests that verify the unknown-severity gate fails first-time ratchet runs for single- and multi-folder scans while still writing baselines. | [OWASP/cve-lite-cli#2127](https://github.com/OWASP/cve-lite-cli/pull/2127) |
+| OpenMS benchmarking | Validated nightly-run selections and timestamps before recovery work starts, returning clear errors for invalid inputs. | [OpenMS/OpenMS-benchmarking#57](https://github.com/OpenMS/OpenMS-benchmarking/pull/57) |
+| FindMyGSoC | Removed an unused empty organization statistics dataset and cleaned up its validator and refresh workflow references. | [S3DFX-CYBER/FindMyGSoC#2148](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2148) |
 | ML4SCI DeepLense AI Scientist | Corrected the Experiment Planner status to show that it is on `main`, with direct links to the implementation and tests. | [ML4SCI/DeepLense-AI-Scientist#102](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/102) |
 | OpenMS benchmarking | Replaced a hardcoded landing-page submission count with the total from the same pinned snapshot used by the generated detail page, plus a regression test and CI coverage. | [OpenMS/OpenMS-benchmarking#44](https://github.com/OpenMS/OpenMS-benchmarking/pull/44) |
 | OWASP legacy2mcp | Added SOAP mutual TLS and WS-Security UsernameToken support. | [OWASP/legacy2mcp#189](https://github.com/OWASP/legacy2mcp/pull/189) |
