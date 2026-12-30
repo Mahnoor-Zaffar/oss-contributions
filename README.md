@@ -7,7 +7,7 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 [![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-38-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30)
 [![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-14-0969da?style=for-the-badge&logo=git)]
 [![legacy2mcp Merged PRs](https://img.shields.io/badge/legacy2mcp_Merged_PRs-7-0969da?style=for-the-badge&logo=github)](https://github.com/OWASP/legacy2mcp/pulls?q=is%3Apr+is%3Amerged+author%3AMahnoor-Zaffar)
-[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
+[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-8-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
 
@@ -24,13 +24,13 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 
 ### Navigate
 
-[My PR contributions](#my-pr-contributions) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Recent merges](#other-recent-merged-contributions) · [Upstream repository statistics](#upstream-repository-statistics) · [How I work](#how-i-approach-upstream-work)
+[My PR contributions](#my-pr-contributions) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Java RMI](#7-owasp-legacy2mcp--allowlisted-java-rmi-tools) · [Windows setup](#8-findmygsoc--windows-local-setup) · [Recent merges](#other-recent-merged-contributions) · [Upstream repository statistics](#upstream-repository-statistics) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
 ## My PR contributions
 
-From 31 December 2025 through 30 December 2026, I authored **38 pull requests that merged across 14 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The six case studies below highlight selected contributions.
+From 31 December 2025 through 30 December 2026, I authored **38 pull requests that merged across 14 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The eight case studies below highlight selected contributions.
 
 | Project | Area | What my PRs changed | Merged PR evidence |
 | --- | --- | --- | --- |
@@ -39,6 +39,8 @@ From 31 December 2025 through 30 December 2026, I authored **38 pull requests th
 | CodeBloom | Backend engineering · security · testing | API hardening and the backend's first automated test suite | [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4) |
 | OWASP legacy2mcp | Enterprise integration · MCP security | Read-only SAP adapter, FHIR connection guide and CapabilityStatement discovery | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) · [#303](https://github.com/OWASP/legacy2mcp/pull/303) |
 | OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and verify signed responses, including timestamp freshness checks | [#201](https://github.com/OWASP/legacy2mcp/pull/201) · [#207](https://github.com/OWASP/legacy2mcp/pull/207) |
+| OWASP legacy2mcp (RMI) | Java integration · MCP security | Expose explicitly allowlisted Java RMI methods as typed tools | [#488](https://github.com/OWASP/legacy2mcp/pull/488) |
+| FindMyGSoC | Contributor experience · Windows | Document local PowerShell setup and edge-function development | [#2150](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2150) |
 | OWASP cve-lite-cli | Supply-chain security · npm dependency identity | Correct workspace directness and resolve npm aliases by canonical registry name | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [#1983](https://github.com/OWASP/cve-lite-cli/pull/1983) |
 
 ## Impact of my merged PRs
@@ -50,6 +52,8 @@ From 31 December 2025 through 30 December 2026, I authored **38 pull requests th
 - Added a typed, allowlist-only SAP RFC/BAPI adapter that prevents arbitrary model-controlled calls and keeps write transactions disabled.
 - Published a live-verified FHIR integration guide and added conservative CapabilityStatement discovery for advertised read and search operations.
 - Added SOAP XML Signature with RSA-SHA256/SHA-256, separate client and service certificates, downgrade protection, and fail-closed response verification.
+- Added typed Java RMI tools with explicit write gating, restricted connections, and deserialization filtering.
+- Documented Windows local setup for FindMyGSoC, including how to run its edge functions.
 - Corrected npm workspace license classification so declared dependencies remain direct while nested copies remain transitive.
 - Fixed license lookups for npm aliases while preserving the installed alias in user-facing findings.
 
@@ -299,12 +303,74 @@ License findings now report dependencies declared by workspace members as direct
 
 ---
 
+## 7. OWASP legacy2mcp — allowlisted Java RMI tools
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/legacy2mcp/pull/488)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk)
+![Security](https://img.shields.io/badge/Focus-MCP_Security-dc2626?style=flat-square)
+![Tests](https://img.shields.io/badge/RMI_Tests-25-8250df?style=flat-square&logo=pytest)
+
+**Merged:** 29 December 2026
+
+**Pull request:** [OWASP/legacy2mcp#488](https://github.com/OWASP/legacy2mcp/pull/488)
+
+**Scope:** Java · Python · RMI · MCP · security boundaries
+
+### Problem
+
+Java RMI services need a way to expose specific remote methods through MCP. A generic remote invocation tool would make it difficult to constrain the target method, overload and write behavior. RMI serialization and stub-advertised endpoints also require explicit trust boundaries.
+
+### Solution
+
+- Added a Python adapter and Java bridge that derive closed tool schemas from configured remote interfaces and method signatures.
+- Required explicit write declarations and hid write tools unless the operator enables write operations.
+- Installed a deserialization filter before registry lookup and restricted connections to configured hosts and ports.
+- Added configuration examples, security guidance, a packaged Java helper and a dedicated CI job.
+- Ran 25 focused RMI tests against the installed wheel with JDK 21 and a loopback registry, covering overloads, write gating, auditing and rejection of unexpected stubs and redirects.
+
+### Impact
+
+Operators can expose a reviewed subset of Java RMI methods as typed MCP tools. The documentation explains plain JRMP trust assumptions and how to handle writes whose outcome is unknown after a timeout. Validation used a local registry; live enterprise deployment remains unverified.
+
+**Merged change:** 13 files, 960 additions, 1 deletion.
+
+---
+
+## 8. FindMyGSoC — Windows local setup
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2150)
+![Documentation](https://img.shields.io/badge/Focus-Documentation-0969da?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-PowerShell-0078D4?style=flat-square&logo=windows)
+
+**Merged:** 26 December 2026
+
+**Pull request:** [S3DFX-CYBER/FindMyGSoC#2150](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2150)
+
+**Scope:** Contributor documentation · PowerShell · local development
+
+### Problem
+
+Windows contributors could hit an execution-policy error when running the documented `npx` command. The local setup guide also left the distinction between serving static pages and running the site's edge functions unclear.
+
+### Solution
+
+- Added PowerShell instructions using the `npx.cmd` shim and documented the CurrentUser execution-policy option.
+- Added a Python HTTP server alternative for serving the static site.
+- Documented Vercel CLI commands for testing edge functions locally and preserved the existing macOS and Linux instructions.
+- Ran the project tests and lint checks locally. The PR noted existing data-validation errors on main and that the Windows commands were checked against documentation.
+
+### Impact
+
+Windows contributors have a documented route to preview the site and a separate development workflow for testing edge functions. The instructions were not executed on a Windows machine during validation.
+
+**Merged change:** One documentation file, 32 additions.
+
+---
+
 ## Other recent merged contributions
 
 | Project | Merged contribution | Evidence |
 | --- | --- | --- |
-| OWASP legacy2mcp | Added typed MCP tools for explicitly allowlisted Java RMI methods, with write gating, deserialization filtering and host/port restrictions. The installed-wheel loopback tests passed; live enterprise deployment remains unverified. | [OWASP/legacy2mcp#488](https://github.com/OWASP/legacy2mcp/pull/488) |
-| FindMyGSoC | Documented Windows PowerShell setup, a Python static-server alternative and Vercel CLI commands for local edge functions. | [S3DFX-CYBER/FindMyGSoC#2150](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2150) |
 | OpenMS benchmarking | Extended the CI coverage guard to track shell contract tests and reject exclusions for tests already run in CI. | [OpenMS/OpenMS-benchmarking#36](https://github.com/OpenMS/OpenMS-benchmarking/pull/36) |
 | ML4SCI DeepLense AI Scientist | Fixed the super-resolution report layout so run lineage, judge comparisons, and total training time display in their intended sections. | [ML4SCI/DeepLense-AI-Scientist#428](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/428) |
 | OWASP cve-lite-cli | Added integration tests that verify the unknown-severity gate fails first-time ratchet runs for single- and multi-folder scans while still writing baselines. | [OWASP/cve-lite-cli#2127](https://github.com/OWASP/cve-lite-cli/pull/2127) |
