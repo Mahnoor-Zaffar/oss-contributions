@@ -4,10 +4,10 @@
 
 A record of the problems I investigated, the changes I shipped, and the outcomes of my merged pull requests in open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-38-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30)
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-39-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30)
 [![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-14-0969da?style=for-the-badge&logo=git)]
-[![legacy2mcp Merged PRs](https://img.shields.io/badge/legacy2mcp_Merged_PRs-7-0969da?style=for-the-badge&logo=github)](https://github.com/OWASP/legacy2mcp/pulls?q=is%3Apr+is%3Amerged+author%3AMahnoor-Zaffar)
-[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-8-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
+[![legacy2mcp Merged PRs](https://img.shields.io/badge/legacy2mcp_Merged_PRs-8-0969da?style=for-the-badge&logo=github)](https://github.com/OWASP/legacy2mcp/pulls?q=is%3Apr+is%3Amerged+author%3AMahnoor-Zaffar)
+[![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-9-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
 
@@ -24,13 +24,13 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 
 ### Navigate
 
-[My PR contributions](#my-pr-contributions) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Java RMI](#7-owasp-legacy2mcp--allowlisted-java-rmi-tools) · [Windows setup](#8-findmygsoc--windows-local-setup) · [Recent merges](#other-recent-merged-contributions) · [Upstream repository statistics](#upstream-repository-statistics) · [How I work](#how-i-approach-upstream-work)
+[My PR contributions](#my-pr-contributions) · [Temporal Rust SDK](#1-temporal-rust-sdk--correct-labelled-heartbeat-metrics) · [VidXP](#2-vidxp--reproducible-indexing-latency-benchmark) · [CodeBloom](#3-codebloom--backend-hardening-and-first-automated-test-suite) · [legacy2mcp integrations](#4-owasp-legacy2mcp--safe-enterprise-integration) · [SOAP WS-Security](#5-owasp-legacy2mcp--soap-ws-security-xml-signature) · [cve-lite-cli](#6-owasp-cve-lite-cli--correct-npm-dependency-identity-and-workspace-classification) · [Java RMI](#7-owasp-legacy2mcp--allowlisted-java-rmi-tools) · [Windows setup](#8-findmygsoc--windows-local-setup) · [CORBA](#9-owasp-legacy2mcp--typed-corba-tools) · [Recent merges](#other-recent-merged-contributions) · [Upstream repository statistics](#upstream-repository-statistics) · [How I work](#how-i-approach-upstream-work)
 
 ---
 
 ## My PR contributions
 
-From 31 December 2025 through 30 December 2026, I authored **38 pull requests that merged across 14 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The eight case studies below highlight selected contributions.
+From 31 December 2025 through 30 December 2026, I authored **39 pull requests that merged across 14 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The nine case studies below highlight selected contributions.
 
 | Project | Area | What my PRs changed | Merged PR evidence |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ From 31 December 2025 through 30 December 2026, I authored **38 pull requests th
 | CodeBloom | Backend engineering · security · testing | API hardening and the backend's first automated test suite | [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4) |
 | OWASP legacy2mcp | Enterprise integration · MCP security | Read-only SAP adapter, FHIR connection guide and CapabilityStatement discovery | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) · [#303](https://github.com/OWASP/legacy2mcp/pull/303) |
 | OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and verify signed responses, including timestamp freshness checks | [#201](https://github.com/OWASP/legacy2mcp/pull/201) · [#207](https://github.com/OWASP/legacy2mcp/pull/207) |
+| OWASP legacy2mcp (CORBA) | Enterprise integration · MCP security | Expose allowlisted IDL operations as typed tools | [#548](https://github.com/OWASP/legacy2mcp/pull/548) |
 | OWASP legacy2mcp (RMI) | Java integration · MCP security | Expose explicitly allowlisted Java RMI methods as typed tools | [#488](https://github.com/OWASP/legacy2mcp/pull/488) |
 | FindMyGSoC | Contributor experience · Windows | Document local PowerShell setup and edge-function development | [#2150](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2150) |
 | OWASP cve-lite-cli | Supply-chain security · npm dependency identity | Correct workspace directness and resolve npm aliases by canonical registry name | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [#1983](https://github.com/OWASP/cve-lite-cli/pull/1983) |
@@ -52,6 +53,7 @@ From 31 December 2025 through 30 December 2026, I authored **38 pull requests th
 - Added a typed, allowlist-only SAP RFC/BAPI adapter that prevents arbitrary model-controlled calls and keeps write transactions disabled.
 - Published a live-verified FHIR integration guide and added conservative CapabilityStatement discovery for advertised read and search operations.
 - Added SOAP XML Signature with RSA-SHA256/SHA-256, separate client and service certificates, downgrade protection, and fail-closed response verification.
+- Added typed CORBA tools with explicit write gates, isolated execution and timeout recovery.
 - Added typed Java RMI tools with explicit write gating, restricted connections, and deserialization filtering.
 - Documented Windows local setup for FindMyGSoC, including how to run its edge functions.
 - Corrected npm workspace license classification so declared dependencies remain direct while nested copies remain transitive.
@@ -364,6 +366,40 @@ Windows contributors could hit an execution-policy error when running the docume
 Windows contributors have a documented route to preview the site and a separate development workflow for testing edge functions. The instructions were not executed on a Windows machine during validation.
 
 **Merged change:** One documentation file, 32 additions.
+
+---
+
+## 9. OWASP legacy2mcp — typed CORBA tools
+
+[![Merged](https://img.shields.io/badge/PR-Merged-2ea44f?style=flat-square&logo=github)](https://github.com/OWASP/legacy2mcp/pull/548)
+![Integration](https://img.shields.io/badge/Focus-CORBA_IDL-8b5cf6?style=flat-square)
+![Security](https://img.shields.io/badge/Focus-MCP_Security-dc2626?style=flat-square)
+![Tests](https://img.shields.io/badge/CORBA_Tests-19-8250df?style=flat-square&logo=pytest)
+
+**Merged:** 30 December 2026
+
+**Pull request:** [OWASP/legacy2mcp#548](https://github.com/OWASP/legacy2mcp/pull/548)
+
+**Scope:** Python · CORBA · IDL · MCP · process isolation
+
+### Problem
+
+CORBA services expose operations through IDL interfaces. An MCP integration needs to map selected operations and their parameter types into tool schemas while keeping write access explicit. Long-running calls also need a recovery path that avoids automatically repeating a write whose outcome may be unknown.
+
+### Solution
+
+- Added one typed MCP tool per allowlisted IDL operation, with closed schemas for inputs and nested objects.
+- Supported targets from an environment-held IOR or a fixed Naming Service endpoint and name path.
+- Returned operation results alongside named out and inout parameters. Unsupported operations are skipped with a review warning.
+- Required an explicit write declaration and a separate adapter setting before write tools become visible.
+- Isolated the ORB in a helper process. On timeout, the adapter discards the helper and its pipes, then starts a fresh helper and checks for schema changes on the next call. It never automatically retries a timed-out write.
+- Added sample configuration, adapter documentation, and a packaged-wheel integration job.
+
+### Impact
+
+Operators can expose a reviewed subset of CORBA operations through typed MCP tools. The installed-wheel tests passed against a loopback omniORBpy servant, including a read, an enabled write and a subsequent read confirming the change. All 13 PR checks passed, including the [CORBA integration job](https://github.com/OWASP/legacy2mcp/actions/runs/52814461071/job/163484208691). Direct IOR resolution was tested locally. Naming Service resolution and live vendor interoperability remain unverified.
+
+**Merged change:** 21 files, 1,063 additions, 3 deletions.
 
 ---
 
