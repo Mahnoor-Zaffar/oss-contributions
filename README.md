@@ -4,8 +4,9 @@
 
 A record of the problems I investigated, the changes I shipped, and the outcomes of my merged pull requests in open-source projects.
 
-[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-31-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-21..2026-12-21)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-13-0969da?style=for-the-badge&logo=git)]
+[![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-38-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30)
+[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-14-0969da?style=for-the-badge&logo=git)]
+[![legacy2mcp Merged PRs](https://img.shields.io/badge/legacy2mcp_Merged_PRs-7-0969da?style=for-the-badge&logo=github)](https://github.com/OWASP/legacy2mcp/pulls?q=is%3Apr+is%3Amerged+author%3AMahnoor-Zaffar)
 [![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-6-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
 [![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
 [![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
@@ -19,7 +20,7 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 > [!NOTE]
 > My contribution totals and case studies cover merged PRs I authored. Each case study links to the PRs behind the changes. The repository statistics describe the projects where I contributed and link to their own sources.
 
-**PR record last verified:** 21 December 2026
+**PR record last verified:** 30 December 2026
 
 ### Navigate
 
@@ -29,14 +30,14 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 
 ## My PR contributions
 
-From 21 December 2025 through 21 December 2026, I authored **31 pull requests that merged across 13 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-21..2026-12-21). The six case studies below highlight selected contributions.
+From 31 December 2025 through 30 December 2026, I authored **38 pull requests that merged across 14 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The six case studies below highlight selected contributions.
 
 | Project | Area | What my PRs changed | Merged PR evidence |
 | --- | --- | --- | --- |
 | Temporal Rust SDK | Distributed systems · observability | Correct worker-heartbeat metrics for buffered and custom metrics backends | [temporalio/sdk-rust#1593](https://github.com/temporalio/sdk-rust/pull/1593) |
 | VidXP | Video intelligence · performance engineering | Reproducible indexing-latency benchmark with real and synthetic media | [grayhatdevelopers/vidxp#128](https://github.com/grayhatdevelopers/vidxp/pull/128) |
 | CodeBloom | Backend engineering · security · testing | API hardening and the backend's first automated test suite | [Eraj67/CodeBloom#4](https://github.com/Eraj67/CodeBloom/pull/4) |
-| OWASP legacy2mcp | Enterprise integration · MCP security | Safe read-only SAP adapter and live-verified FHIR connection guide | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) |
+| OWASP legacy2mcp | Enterprise integration · MCP security | Read-only SAP adapter, FHIR connection guide and CapabilityStatement discovery | [#177](https://github.com/OWASP/legacy2mcp/pull/177) · [#173](https://github.com/OWASP/legacy2mcp/pull/173) · [#303](https://github.com/OWASP/legacy2mcp/pull/303) |
 | OWASP legacy2mcp (SOAP) | Application security · XML Signature | Sign SOAP requests and verify signed responses, including timestamp freshness checks | [#201](https://github.com/OWASP/legacy2mcp/pull/201) · [#207](https://github.com/OWASP/legacy2mcp/pull/207) |
 | OWASP cve-lite-cli | Supply-chain security · npm dependency identity | Correct workspace directness and resolve npm aliases by canonical registry name | [#1926](https://github.com/OWASP/cve-lite-cli/pull/1926) · [#1983](https://github.com/OWASP/cve-lite-cli/pull/1983) |
 
@@ -47,7 +48,7 @@ From 21 December 2025 through 21 December 2026, I authored **31 pull requests th
 - Added 105 backend tests while fixing authentication, upload, routing, and error-handling defects.
 - Worked through upstream review: the Temporal contribution was redesigned after requested changes, then approved and merged.
 - Added a typed, allowlist-only SAP RFC/BAPI adapter that prevents arbitrary model-controlled calls and keeps write transactions disabled.
-- Published a live-verified FHIR integration guide covering discovery limits, narrow read-only allowlists, PHI handling, and audit-log risks.
+- Published a live-verified FHIR integration guide and added conservative CapabilityStatement discovery for advertised read and search operations.
 - Added SOAP XML Signature with RSA-SHA256/SHA-256, separate client and service certificates, downgrade protection, and fail-closed response verification.
 - Corrected npm workspace license classification so declared dependencies remain direct while nested copies remain transitive.
 - Fixed license lookups for npm aliases while preserving the installed alias in user-facing findings.
@@ -207,7 +208,7 @@ For SAP, I added the first read-only RFC/BAPI adapter slice:
 - Kept configured write functions hidden even when write operations are enabled.
 - Opened and closed a separate connection per tool call, applied timeouts, and converted BAPI error returns into clean adapter errors.
 
-For FHIR, I added a live-verified connection guide:
+For FHIR, I added a live-verified connection guide and later implemented CapabilityStatement discovery in [#303](https://github.com/OWASP/legacy2mcp/pull/303):
 
 - Documented the exact REST initialization flow and why HAPI's OpenAPI document is not discovered automatically.
 - Showed contract-based discovery through `/api-docs`, including the need to reduce 4,611 discovered operations before exposure.
@@ -302,6 +303,8 @@ License findings now report dependencies declared by workspace members as direct
 
 | Project | Merged contribution | Evidence |
 | --- | --- | --- |
+| OWASP legacy2mcp | Added typed MCP tools for explicitly allowlisted Java RMI methods, with write gating, deserialization filtering and host/port restrictions. The installed-wheel loopback tests passed; live enterprise deployment remains unverified. | [OWASP/legacy2mcp#488](https://github.com/OWASP/legacy2mcp/pull/488) |
+| FindMyGSoC | Documented Windows PowerShell setup, a Python static-server alternative and Vercel CLI commands for local edge functions. | [S3DFX-CYBER/FindMyGSoC#2150](https://github.com/S3DFX-CYBER/FindMyGSoC/pull/2150) |
 | OpenMS benchmarking | Extended the CI coverage guard to track shell contract tests and reject exclusions for tests already run in CI. | [OpenMS/OpenMS-benchmarking#36](https://github.com/OpenMS/OpenMS-benchmarking/pull/36) |
 | ML4SCI DeepLense AI Scientist | Fixed the super-resolution report layout so run lineage, judge comparisons, and total training time display in their intended sections. | [ML4SCI/DeepLense-AI-Scientist#428](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/428) |
 | OWASP cve-lite-cli | Added integration tests that verify the unknown-severity gate fails first-time ratchet runs for single- and multi-folder scans while still writing baselines. | [OWASP/cve-lite-cli#2127](https://github.com/OWASP/cve-lite-cli/pull/2127) |
@@ -314,6 +317,15 @@ License findings now report dependencies declared by workspace members as direct
 | OpenMS benchmarking | Made fixture provenance checks return a failure if any fixture comparison reports a mismatch. | [OpenMS/OpenMS-benchmarking#53](https://github.com/OpenMS/OpenMS-benchmarking/pull/53) |
 
 ---
+
+### Additional merged PRs in the reporting period
+
+| Project | Merged work | Evidence |
+| --- | --- | --- |
+| Linkedkraft | Restored the provenance-aware Voice DNA corpus and independent writing scores, modernized configuration, and organized project domains and tests. | [#38](https://github.com/Linkedkraft/Linkedkraft/pull/38) · [#37](https://github.com/Linkedkraft/Linkedkraft/pull/37) · [#35](https://github.com/Linkedkraft/Linkedkraft/pull/35) · [#28](https://github.com/Linkedkraft/Linkedkraft/pull/28) |
+| CodeBloom | Added the backend API, improved profiles and authentication, documented backend architecture and remaining tasks, and updated environment configuration. | [#2](https://github.com/Eraj67/CodeBloom/pull/2) · [#3](https://github.com/Eraj67/CodeBloom/pull/3) · [#21](https://github.com/Eraj67/CodeBloom/pull/21) · [#26](https://github.com/Eraj67/CodeBloom/pull/26) · [#28](https://github.com/Eraj67/CodeBloom/pull/28) |
+| result-kit | Exported expectOk and expectErr assertion helpers. | [#58](https://github.com/alifaroo-q/result-kit/pull/58) |
+| devtasks | Added Docker configuration generation and a gitignore file. | [#368](https://github.com/shamilahmdt/devtasks/pull/368) · [#370](https://github.com/shamilahmdt/devtasks/pull/370) |
 
 ## Upstream repository statistics
 
