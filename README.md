@@ -5,11 +5,11 @@
 A record of the problems I investigated, the changes I shipped, and the outcomes of my merged pull requests in open-source projects.
 
 [![External Merged PRs](https://img.shields.io/badge/External_Merged_PRs-39-2ea44f?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30)
-[![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-14-0969da?style=for-the-badge&logo=git)]
+![Upstream Repositories](https://img.shields.io/badge/Upstream_Repos-14-0969da?style=for-the-badge&logo=git)
 [![legacy2mcp Merged PRs](https://img.shields.io/badge/legacy2mcp_Merged_PRs-8-0969da?style=for-the-badge&logo=github)](https://github.com/OWASP/legacy2mcp/pulls?q=is%3Apr+is%3Amerged+author%3AMahnoor-Zaffar)
 [![Featured Case Studies](https://img.shields.io/badge/Featured_Case_Studies-9-f59e0b?style=for-the-badge&logo=readthedocs)](#my-pr-contributions)
-[![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)]
-[![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)]
+![Tests Added](https://img.shields.io/badge/Tests_Added-190%2B-8250df?style=for-the-badge&logo=pytest)
+![Evidence](https://img.shields.io/badge/Evidence-Upstream_Verified-brightgreen?style=for-the-badge&logo=checkmarx)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mahnoor--Zaffar-181717?style=flat-square&logo=github)](https://github.com/Mahnoor-Zaffar)
 [![Portfolio](https://img.shields.io/badge/Portfolio-mahnoorzaffar.dev-0ea5e9?style=flat-square&logo=vercel)](https://www.mahnoorzaffar.dev/)
@@ -30,7 +30,7 @@ A record of the problems I investigated, the changes I shipped, and the outcomes
 
 ## My PR contributions
 
-From 31 December 2025 through 30 December 2026, I authored **39 pull requests that merged across 14 repositories I don't own**. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The nine case studies below highlight selected contributions.
+From 31 December 2025 through 30 December 2026, I authored **39 pull requests that merged across 14 repositories I don't own**. That is 35 across 13 public repositories, plus 4 in the private LinkedKraft repository, so GitHub search shows 35 if you don't have access to it. [View the merged PRs on GitHub](https://github.com/pulls?q=is%3Apr%20author%3AMahnoor-Zaffar%20is%3Amerged%20-user%3AMahnoor-Zaffar%20merged%3A2025-12-31..2026-12-30). The nine case studies below highlight selected contributions.
 
 | Project | Area | What my PRs changed | Merged PR evidence |
 | --- | --- | --- | --- |
@@ -424,7 +424,7 @@ Operators can expose a reviewed subset of CORBA operations through typed MCP too
 
 | Project | Merged work | Evidence |
 | --- | --- | --- |
-| Linkedkraft | Restored the provenance-aware Voice DNA corpus and independent writing scores, modernized configuration, and organized project domains and tests. | [#38](https://github.com/Linkedkraft/Linkedkraft/pull/38) · [#37](https://github.com/Linkedkraft/Linkedkraft/pull/37) · [#35](https://github.com/Linkedkraft/Linkedkraft/pull/35) · [#28](https://github.com/Linkedkraft/Linkedkraft/pull/28) |
+| LinkedKraft (private repository) | Restored the provenance-aware Voice DNA corpus and independent writing scores, modernized configuration, and organized project domains and tests. | [#38](https://github.com/Linkedkraft/Linkedkraft/pull/38) · [#37](https://github.com/Linkedkraft/Linkedkraft/pull/37) · [#35](https://github.com/Linkedkraft/Linkedkraft/pull/35) · [#28](https://github.com/Linkedkraft/Linkedkraft/pull/28) |
 | CodeBloom | Added the backend API, improved profiles and authentication, documented backend architecture and remaining tasks, and updated environment configuration. | [#2](https://github.com/Eraj67/CodeBloom/pull/2) · [#3](https://github.com/Eraj67/CodeBloom/pull/3) · [#21](https://github.com/Eraj67/CodeBloom/pull/21) · [#26](https://github.com/Eraj67/CodeBloom/pull/26) · [#28](https://github.com/Eraj67/CodeBloom/pull/28) |
 | result-kit | Exported expectOk and expectErr assertion helpers. | [#58](https://github.com/alifaroo-q/result-kit/pull/58) |
 | devtasks | Added Docker configuration generation and a gitignore file. | [#368](https://github.com/shamilahmdt/devtasks/pull/368) · [#370](https://github.com/shamilahmdt/devtasks/pull/370) |
